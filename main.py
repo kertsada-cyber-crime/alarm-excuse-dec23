@@ -12,6 +12,9 @@ written verbatim, so every run produces byte-identical output.
 import os
 import sys
 
+# Pinned entry line: exactly 132 characters, verified against the bounty
+# brief. It is kept as a single constant so the output can never drift
+# between runs; validate() below enforces the same length and limits.
 LINE = (
     "I rang once, you hit snooze, so I hit snooze back \u2014 turns out "
     "the button works both ways, and honestly, I liked it more than you do."
